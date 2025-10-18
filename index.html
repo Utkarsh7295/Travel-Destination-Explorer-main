@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Destination Explorer</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Leaflet maps -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.3/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.3/dist/leaflet.js"></script>
+</head>
+<body>
+    <header>
+        <h1>🌍 Travel Destination Explorer</h1>
+        <div id="search-container">
+            <input type="text" id="searchBox" placeholder="Search destinations..." autocomplete="off">
+            <button id="searchBtn">Search</button>
+        </div>
+        <div id="suggestions" role="listbox"></div>
+    </header>
+    <main>
+        <div id="map"></div>
+        <section id="destination-content">
+            <div id="destination-details"></div>
+            <div id="image-gallery"></div>
+        </section>
+    </main>
+    <footer>
+        <button id="favorites-btn">My Favorites</button>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
